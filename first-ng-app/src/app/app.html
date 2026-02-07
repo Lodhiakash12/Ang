@@ -1,0 +1,60 @@
+
+<h1>Hello Angular 21</h1>
+
+
+<app-login></app-login>
+<app-signup></app-signup>
+<!-- <button (click)="event()">Click</button>
+<button (click)="getname()" >Add</button>
+<h1>{{count}}</h1>
+<button (click)="plus()" >+</button>
+<button (click)="minus()" >-</button>
+<button (click)="reset( )" >Reset</button> -->
+
+<!-- <button (click)="handle($event)" >Cleic</button>
+
+<div class="d1" (mouseenter)="hdev($event)" ></div>  -->
+
+<h1>{{displayname}}</h1>
+
+<input type="text" (input)="getname($event)" name="" id="">
+  <button  (click)="showname()"  >Add</button>
+
+  <hr>
+  <input type="email" name="" #emailfl id="">
+  <button (click)="getmail(emailfl.value)" > Add</button>
+
+<br>
+  
+
+
+
+  <button   (click)="handlecolor('red')" >red</button>
+  <button   (click)="handlecolor('blue')" >red</button>
+  <button   (click)="handlecolor('gold')" >red</button>
+
+  <input type="text" #colorfl  (input)="fixcl(colorfl.value)" >
+
+  
+  
+
+@switch (color) {
+    @case ('red') {
+      <div style="background-color: red;" >red</div>
+    }
+
+    @case ('blue') {
+      <div style="background-color: blue;" >red</div>
+
+    }
+
+    @default {
+      <div style="background-color: gold;" >red</div>
+
+    }
+
+
+
+
+
+}
